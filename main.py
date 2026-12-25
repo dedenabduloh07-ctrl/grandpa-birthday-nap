@@ -1,4 +1,4 @@
-"""Grandpa napping through his own birthday surprise (revised after viewing a first render).
+"""Grandpa napping through his own birthday surprise (revised after viewing a first render). Finisher pass: PNG verified 1024x1024.
 
 Flat, bold illustration drawn deterministically with the standard
 library only: a tiny raster canvas (rect / ellipse / polygon / thick
@@ -208,4 +208,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
